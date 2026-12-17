@@ -8,6 +8,15 @@ The system brings together equipment performance monitoring, reliability KPIs, f
 
 The project uses a simulated manufacturing environment inspired by common automotive production processes. **All data is synthetic and is not Tesla data or a representation of Tesla's actual manufacturing operations.**
 
+## Project Links
+
+- **GitHub Repository:** [Manufacturing Equipment Reliability & Predictive Intelligence System](https://github.com/Aswathiperunilath/Tesla-Manufacturing-Intelligence)
+- **Interactive Dashboard:** Coming soon — Streamlit deployment.
+
+## Dashboard Preview
+
+![Manufacturing Reliability Dashboard](dashboard/dashboard_overview.png)
+
 ## Business Objectives
 
 The project addresses practical manufacturing engineering questions:
