@@ -1,0 +1,3 @@
+production_area,target_units,actual_units,estimated_lost_units,downtime_hours,achievement_pct
+Powertrain,491400,468343,24064,290.32,95.31
+Vehicle,354900,335958,19651,363.43,94.66

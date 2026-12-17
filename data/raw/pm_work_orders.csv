@@ -1,0 +1,229 @@
+work_order_id,equipment_id,planned_date,maintenance_type,planned_hours,actual_hours,finding,follow_up_required,maintenance_cost_eur
+PM-00001,MTR-001,2025-01-01,Preventive,3.83,4.26,No issue found,False,420.75
+PM-00002,MTR-001,2025-01-31,Preventive,2.2,1.92,No issue found,False,262.8
+PM-00003,MTR-001,2025-03-02,Preventive,3.35,3.31,Component replacement recommended,True,376.1
+PM-00004,MTR-001,2025-04-01,Preventive,3.55,3.54,No issue found,False,390.75
+PM-00005,MTR-001,2025-05-01,Preventive,1.92,2.4,Alignment adjustment,False,173.42
+PM-00006,MTR-001,2025-05-31,Preventive,3.34,4.88,Wear detected,True,361.31
+PM-00007,MTR-001,2025-06-30,Preventive,3.63,4.33,Alignment adjustment,False,418.35
+PM-00008,MTR-001,2025-07-30,Preventive,3.25,3.37,No issue found,False,244.19
+PM-00009,MTR-001,2025-08-29,Preventive,2.51,2.96,Wear detected,True,259.0
+PM-00010,MTR-001,2025-09-28,Preventive,3.36,4.85,No issue found,False,424.84
+PM-00011,MTR-001,2025-10-28,Preventive,3.03,3.61,No issue found,False,378.23
+PM-00012,MTR-001,2025-11-27,Preventive,3.88,5.12,Component replacement recommended,True,492.28
+PM-00013,MTR-001,2025-12-27,Preventive,2.06,2.61,Lubrication required,False,372.34
+PM-00014,MTR-001,2026-01-26,Preventive,1.28,1.43,Alignment adjustment,False,161.13
+PM-00015,MTR-001,2026-02-25,Preventive,3.36,3.69,Component replacement recommended,True,401.5
+PM-00016,MTR-001,2026-03-27,Preventive,1.9,2.57,No issue found,False,286.76
+PM-00017,MTR-001,2026-04-26,Preventive,2.98,4.14,No issue found,False,277.15
+PM-00018,MTR-001,2026-05-26,Preventive,3.14,3.82,Lubrication required,False,225.51
+PM-00019,MTR-001,2026-06-25,Preventive,2.04,2.88,No issue found,False,255.46
+PM-00020,MTR-002,2025-01-01,Preventive,3.84,3.39,Alignment adjustment,False,249.39
+PM-00021,MTR-002,2025-01-31,Preventive,3.6,4.81,Component replacement recommended,True,308.38
+PM-00022,MTR-002,2025-03-02,Preventive,2.59,3.51,No issue found,False,249.24
+PM-00023,MTR-002,2025-04-01,Preventive,1.08,1.59,Wear detected,True,246.14
+PM-00024,MTR-002,2025-05-01,Preventive,3.23,3.86,Lubrication required,False,314.18
+PM-00025,MTR-002,2025-05-31,Preventive,2.92,2.86,Component replacement recommended,True,345.87
+PM-00026,MTR-002,2025-06-30,Preventive,2.05,2.51,No issue found,False,364.4
+PM-00027,MTR-002,2025-07-30,Preventive,3.71,5.38,No issue found,False,325.45
+PM-00028,MTR-002,2025-08-29,Preventive,1.64,1.49,No issue found,False,117.21
+PM-00029,MTR-002,2025-09-28,Preventive,3.97,3.57,No issue found,False,383.36
+PM-00030,MTR-002,2025-10-28,Preventive,2.74,3.71,Wear detected,True,402.16
+PM-00031,MTR-002,2025-11-27,Preventive,2.92,3.47,Wear detected,True,294.99
+PM-00032,MTR-002,2025-12-27,Preventive,2.04,2.35,No issue found,False,318.05
+PM-00033,MTR-002,2026-01-26,Preventive,1.78,1.69,No issue found,False,296.38
+PM-00034,MTR-002,2026-02-25,Preventive,1.99,2.58,Alignment adjustment,False,170.94
+PM-00035,MTR-002,2026-03-27,Preventive,3.3,3.46,No issue found,False,347.64
+PM-00036,MTR-002,2026-04-26,Preventive,3.73,3.89,Wear detected,True,280.48
+PM-00037,MTR-002,2026-05-26,Preventive,2.66,3.34,Wear detected,True,327.5
+PM-00038,MTR-002,2026-06-25,Preventive,1.41,1.83,Wear detected,True,268.01
+PM-00039,MTR-003,2025-01-01,Preventive,1.22,1.39,Lubrication required,False,115.8
+PM-00040,MTR-003,2025-01-31,Preventive,1.67,1.9,Alignment adjustment,False,173.35
+PM-00041,MTR-003,2025-03-02,Preventive,3.49,4.2,Alignment adjustment,False,335.56
+PM-00042,MTR-003,2025-04-01,Preventive,2.5,3.13,Component replacement recommended,True,288.44
+PM-00043,MTR-003,2025-05-01,Preventive,2.59,3.21,Alignment adjustment,False,199.89
+PM-00044,MTR-003,2025-05-31,Preventive,2.55,2.97,Component replacement recommended,True,281.13
+PM-00045,MTR-003,2025-06-30,Preventive,2.4,3.54,Lubrication required,False,239.71
+PM-00046,MTR-003,2025-07-30,Preventive,1.65,1.5,No issue found,False,197.03
+PM-00047,MTR-003,2025-08-29,Preventive,3.31,4.39,No issue found,False,366.12
+PM-00048,MTR-003,2025-09-28,Preventive,1.46,2.13,No issue found,False,270.1
+PM-00049,MTR-003,2025-10-28,Preventive,1.98,2.51,Lubrication required,False,317.6
+PM-00050,MTR-003,2025-11-27,Preventive,1.69,2.43,Lubrication required,False,312.98
+PM-00051,MTR-003,2025-12-27,Preventive,3.55,5.32,No issue found,False,348.48
+PM-00052,MTR-003,2026-01-26,Preventive,1.75,1.79,Wear detected,True,334.49
+PM-00053,MTR-003,2026-02-25,Preventive,3.97,4.73,Wear detected,True,446.23
+PM-00054,MTR-003,2026-03-27,Preventive,3.8,3.73,Lubrication required,False,392.26
+PM-00055,MTR-003,2026-04-26,Preventive,1.91,2.17,Component replacement recommended,True,350.87
+PM-00056,MTR-003,2026-05-26,Preventive,3.72,5.09,No issue found,False,344.91
+PM-00057,MTR-003,2026-06-25,Preventive,2.64,3.21,Lubrication required,False,324.15
+PM-00058,MTR-004,2025-01-01,Preventive,2.22,2.97,No issue found,False,245.31
+PM-00059,MTR-004,2025-01-31,Preventive,1.38,1.34,Alignment adjustment,False,192.5
+PM-00060,MTR-004,2025-03-02,Preventive,1.68,2.26,Wear detected,True,143.13
+PM-00061,MTR-004,2025-04-01,Preventive,1.95,1.88,Wear detected,True,180.75
+PM-00062,MTR-004,2025-05-01,Preventive,1.19,1.05,Wear detected,True,85.18
+PM-00063,MTR-004,2025-05-31,Preventive,3.55,3.38,Wear detected,True,290.07
+PM-00064,MTR-004,2025-06-30,Preventive,2.33,2.09,Alignment adjustment,False,326.79
+PM-00065,MTR-004,2025-07-30,Preventive,1.03,1.0,Component replacement recommended,True,198.89
+PM-00066,MTR-004,2025-08-29,Preventive,1.45,1.42,Wear detected,True,257.62
+PM-00067,MTR-004,2025-09-28,Preventive,2.8,4.11,Lubrication required,False,293.34
+PM-00068,MTR-004,2025-10-28,Preventive,2.43,2.63,No issue found,False,166.35
+PM-00069,MTR-004,2025-11-27,Preventive,2.06,2.7,No issue found,False,256.22
+PM-00070,MTR-004,2025-12-27,Preventive,2.93,3.65,Alignment adjustment,False,383.51
+PM-00071,MTR-004,2026-01-26,Preventive,3.14,2.88,Lubrication required,False,300.99
+PM-00072,MTR-004,2026-02-25,Preventive,1.74,1.53,No issue found,False,203.52
+PM-00073,MTR-004,2026-03-27,Preventive,2.24,2.16,Alignment adjustment,False,337.33
+PM-00074,MTR-004,2026-04-26,Preventive,1.6,2.33,No issue found,False,345.33
+PM-00075,MTR-004,2026-05-26,Preventive,3.86,3.31,Alignment adjustment,False,402.32
+PM-00076,MTR-004,2026-06-25,Preventive,3.72,5.51,Wear detected,True,311.67
+PM-00077,BAT-001,2025-01-01,Preventive,3.55,4.43,Wear detected,True,334.44
+PM-00078,BAT-001,2025-01-31,Preventive,2.72,2.58,Alignment adjustment,False,170.34
+PM-00079,BAT-001,2025-03-02,Preventive,3.19,4.47,Lubrication required,False,356.72
+PM-00080,BAT-001,2025-04-01,Preventive,1.94,2.87,Alignment adjustment,False,248.94
+PM-00081,BAT-001,2025-05-01,Preventive,1.52,1.51,Lubrication required,False,309.85
+PM-00082,BAT-001,2025-05-31,Preventive,3.2,3.17,Alignment adjustment,False,265.36
+PM-00083,BAT-001,2025-06-30,Preventive,3.56,3.59,Wear detected,True,406.19
+PM-00084,BAT-001,2025-07-30,Preventive,1.77,2.3,Component replacement recommended,True,173.53
+PM-00085,BAT-001,2025-08-29,Preventive,1.27,1.64,No issue found,False,124.39
+PM-00086,BAT-001,2025-09-28,Preventive,2.43,3.26,No issue found,False,260.19
+PM-00087,BAT-001,2025-10-28,Preventive,3.54,4.21,Alignment adjustment,False,330.29
+PM-00088,BAT-001,2025-11-27,Preventive,3.86,4.91,No issue found,False,460.4
+PM-00089,BAT-001,2025-12-27,Preventive,2.47,2.33,No issue found,False,293.1
+PM-00090,BAT-001,2026-01-26,Preventive,1.14,1.18,No issue found,False,183.68
+PM-00091,BAT-001,2026-02-25,Preventive,2.24,2.66,No issue found,False,164.73
+PM-00092,BAT-001,2026-03-27,Preventive,2.84,3.1,Wear detected,True,202.71
+PM-00093,BAT-001,2026-04-26,Preventive,1.04,1.05,Lubrication required,False,167.1
+PM-00094,BAT-001,2026-05-26,Preventive,3.43,3.76,Lubrication required,False,341.05
+PM-00095,BAT-001,2026-06-25,Preventive,1.07,1.27,No issue found,False,183.64
+PM-00096,BAT-002,2025-01-01,Preventive,1.3,1.77,Component replacement recommended,True,119.86
+PM-00097,BAT-002,2025-01-31,Preventive,2.8,3.77,No issue found,False,384.22
+PM-00098,BAT-002,2025-03-02,Preventive,2.9,4.22,Component replacement recommended,True,241.88
+PM-00099,BAT-002,2025-04-01,Preventive,2.33,2.81,No issue found,False,238.86
+PM-00100,BAT-002,2025-05-01,Preventive,3.96,3.41,Lubrication required,False,379.06
+PM-00101,BAT-002,2025-05-31,Preventive,1.97,2.29,Component replacement recommended,True,244.39
+PM-00102,BAT-002,2025-06-30,Preventive,1.39,1.23,Component replacement recommended,True,147.52
+PM-00103,BAT-002,2025-07-30,Preventive,2.51,2.28,Lubrication required,False,344.06
+PM-00104,BAT-002,2025-08-29,Preventive,2.51,3.72,No issue found,False,319.56
+PM-00105,BAT-002,2025-09-28,Preventive,3.58,4.09,No issue found,False,414.52
+PM-00106,BAT-002,2025-10-28,Preventive,2.17,2.59,Component replacement recommended,True,195.35
+PM-00107,BAT-002,2025-11-27,Preventive,1.9,1.65,Lubrication required,False,153.24
+PM-00108,BAT-002,2025-12-27,Preventive,3.04,2.94,Wear detected,True,229.08
+PM-00109,BAT-002,2026-01-26,Preventive,2.07,2.23,Wear detected,True,239.67
+PM-00110,BAT-002,2026-02-25,Preventive,2.08,2.92,Wear detected,True,217.2
+PM-00111,BAT-002,2026-03-27,Preventive,3.7,3.97,No issue found,False,329.37
+PM-00112,BAT-002,2026-04-26,Preventive,1.37,1.38,Alignment adjustment,False,125.01
+PM-00113,BAT-002,2026-05-26,Preventive,3.42,4.99,Wear detected,True,425.8
+PM-00114,BAT-002,2026-06-25,Preventive,3.14,4.7,No issue found,False,291.43
+PM-00115,VEH-001,2025-01-01,Preventive,2.56,3.06,No issue found,False,311.76
+PM-00116,VEH-001,2025-01-31,Preventive,1.04,1.51,No issue found,False,111.18
+PM-00117,VEH-001,2025-03-02,Preventive,1.32,1.33,No issue found,False,101.06
+PM-00118,VEH-001,2025-04-01,Preventive,1.84,1.79,Lubrication required,False,200.66
+PM-00119,VEH-001,2025-05-01,Preventive,2.02,2.15,No issue found,False,138.75
+PM-00120,VEH-001,2025-05-31,Preventive,1.61,2.16,Component replacement recommended,True,337.96
+PM-00121,VEH-001,2025-06-30,Preventive,2.51,3.0,No issue found,False,344.27
+PM-00122,VEH-001,2025-07-30,Preventive,3.29,4.6,Component replacement recommended,True,346.36
+PM-00123,VEH-001,2025-08-29,Preventive,3.3,4.53,No issue found,False,451.87
+PM-00124,VEH-001,2025-09-28,Preventive,1.28,1.92,Alignment adjustment,False,142.68
+PM-00125,VEH-001,2025-10-28,Preventive,2.97,2.59,Alignment adjustment,False,330.15
+PM-00126,VEH-001,2025-11-27,Preventive,2.81,3.95,No issue found,False,280.3
+PM-00127,VEH-001,2025-12-27,Preventive,2.24,1.97,Lubrication required,False,182.91
+PM-00128,VEH-001,2026-01-26,Preventive,2.18,2.46,Alignment adjustment,False,207.56
+PM-00129,VEH-001,2026-02-25,Preventive,3.68,4.15,No issue found,False,339.75
+PM-00130,VEH-001,2026-03-27,Preventive,2.25,2.29,Lubrication required,False,173.32
+PM-00131,VEH-001,2026-04-26,Preventive,2.06,2.51,Lubrication required,False,331.74
+PM-00132,VEH-001,2026-05-26,Preventive,1.77,2.62,Alignment adjustment,False,368.63
+PM-00133,VEH-001,2026-06-25,Preventive,3.51,3.31,Lubrication required,False,226.28
+PM-00134,VEH-002,2025-01-01,Preventive,3.45,4.24,No issue found,False,438.03
+PM-00135,VEH-002,2025-01-31,Preventive,1.35,1.64,Wear detected,True,121.67
+PM-00136,VEH-002,2025-03-02,Preventive,2.79,3.85,No issue found,False,327.49
+PM-00137,VEH-002,2025-04-01,Preventive,1.78,2.28,No issue found,False,345.59
+PM-00138,VEH-002,2025-05-01,Preventive,3.68,3.57,No issue found,False,330.64
+PM-00139,VEH-002,2025-05-31,Preventive,3.15,3.58,No issue found,False,224.75
+PM-00140,VEH-002,2025-06-30,Preventive,4.0,4.58,Alignment adjustment,False,355.96
+PM-00141,VEH-002,2025-07-30,Preventive,3.77,3.42,No issue found,False,398.68
+PM-00142,VEH-002,2025-08-29,Preventive,3.84,4.05,Lubrication required,False,323.94
+PM-00143,VEH-002,2025-09-28,Preventive,2.25,2.19,Component replacement recommended,True,190.85
+PM-00144,VEH-002,2025-10-28,Preventive,3.12,2.79,No issue found,False,307.74
+PM-00145,VEH-002,2025-11-27,Preventive,2.02,2.58,No issue found,False,362.81
+PM-00146,VEH-002,2025-12-27,Preventive,3.25,4.61,No issue found,False,321.72
+PM-00147,VEH-002,2026-01-26,Preventive,2.11,2.53,No issue found,False,164.78
+PM-00148,VEH-002,2026-02-25,Preventive,2.11,2.14,Lubrication required,False,176.05
+PM-00149,VEH-002,2026-03-27,Preventive,1.79,2.25,Lubrication required,False,213.98
+PM-00150,VEH-002,2026-04-26,Preventive,2.6,3.51,Lubrication required,False,327.73
+PM-00151,VEH-002,2026-05-26,Preventive,3.9,4.64,Component replacement recommended,True,427.33
+PM-00152,VEH-002,2026-06-25,Preventive,1.18,1.33,Wear detected,True,310.92
+PM-00153,VEH-003,2025-01-01,Preventive,2.38,2.17,Wear detected,True,162.0
+PM-00154,VEH-003,2025-01-31,Preventive,3.25,3.83,Wear detected,True,405.1
+PM-00155,VEH-003,2025-03-02,Preventive,2.89,3.61,Alignment adjustment,False,388.62
+PM-00156,VEH-003,2025-04-01,Preventive,3.61,3.15,Wear detected,True,228.78
+PM-00157,VEH-003,2025-05-01,Preventive,3.58,4.55,Lubrication required,False,289.78
+PM-00158,VEH-003,2025-05-31,Preventive,2.02,2.64,No issue found,False,177.31
+PM-00159,VEH-003,2025-06-30,Preventive,3.66,4.93,No issue found,False,330.95
+PM-00160,VEH-003,2025-07-30,Preventive,3.92,5.14,Wear detected,True,344.4
+PM-00161,VEH-003,2025-08-29,Preventive,1.9,1.66,Wear detected,True,119.18
+PM-00162,VEH-003,2025-09-28,Preventive,1.01,1.34,Component replacement recommended,True,260.75
+PM-00163,VEH-003,2025-10-28,Preventive,2.41,2.81,Lubrication required,False,236.3
+PM-00164,VEH-003,2025-11-27,Preventive,2.57,2.9,Wear detected,True,366.79
+PM-00165,VEH-003,2025-12-27,Preventive,3.99,3.6,Lubrication required,False,242.56
+PM-00166,VEH-003,2026-01-26,Preventive,2.06,2.14,No issue found,False,300.82
+PM-00167,VEH-003,2026-02-25,Preventive,2.49,3.6,No issue found,False,217.54
+PM-00168,VEH-003,2026-03-27,Preventive,2.21,1.99,No issue found,False,342.45
+PM-00169,VEH-003,2026-04-26,Preventive,1.63,1.6,Wear detected,True,216.36
+PM-00170,VEH-003,2026-05-26,Preventive,2.74,3.0,Alignment adjustment,False,204.49
+PM-00171,VEH-003,2026-06-25,Preventive,2.29,2.97,Alignment adjustment,False,253.87
+PM-00172,VEH-004,2025-01-01,Preventive,2.7,2.42,No issue found,False,161.37
+PM-00173,VEH-004,2025-01-31,Preventive,3.18,3.3,Wear detected,True,203.01
+PM-00174,VEH-004,2025-03-02,Preventive,3.59,5.0,No issue found,False,275.23
+PM-00175,VEH-004,2025-04-01,Preventive,1.17,1.64,No issue found,False,229.34
+PM-00176,VEH-004,2025-05-01,Preventive,2.28,3.12,Lubrication required,False,289.91
+PM-00177,VEH-004,2025-05-31,Preventive,3.97,3.76,Alignment adjustment,False,221.86
+PM-00178,VEH-004,2025-06-30,Preventive,2.43,3.47,Wear detected,True,347.31
+PM-00179,VEH-004,2025-07-30,Preventive,1.79,2.01,Lubrication required,False,241.2
+PM-00180,VEH-004,2025-08-29,Preventive,2.39,2.54,No issue found,False,207.11
+PM-00181,VEH-004,2025-09-28,Preventive,2.1,1.99,Alignment adjustment,False,257.99
+PM-00182,VEH-004,2025-10-28,Preventive,1.4,1.82,Alignment adjustment,False,169.62
+PM-00183,VEH-004,2025-11-27,Preventive,1.45,1.24,No issue found,False,257.22
+PM-00184,VEH-004,2025-12-27,Preventive,3.96,3.48,Alignment adjustment,False,212.85
+PM-00185,VEH-004,2026-01-26,Preventive,2.78,3.73,Lubrication required,False,211.45
+PM-00186,VEH-004,2026-02-25,Preventive,2.79,4.17,No issue found,False,271.85
+PM-00187,VEH-004,2026-03-27,Preventive,1.37,1.66,Wear detected,True,283.98
+PM-00188,VEH-004,2026-04-26,Preventive,3.26,4.66,Alignment adjustment,False,308.08
+PM-00189,VEH-004,2026-05-26,Preventive,2.67,2.79,No issue found,False,368.95
+PM-00190,VEH-004,2026-06-25,Preventive,3.05,4.52,Lubrication required,False,365.2
+PM-00191,VEH-005,2025-01-01,Preventive,2.46,2.26,No issue found,False,254.56
+PM-00192,VEH-005,2025-01-31,Preventive,1.2,1.75,No issue found,False,157.56
+PM-00193,VEH-005,2025-03-02,Preventive,3.3,3.01,Component replacement recommended,True,334.13
+PM-00194,VEH-005,2025-04-01,Preventive,1.21,1.57,Wear detected,True,271.98
+PM-00195,VEH-005,2025-05-01,Preventive,3.48,4.58,Wear detected,True,320.78
+PM-00196,VEH-005,2025-05-31,Preventive,3.09,4.55,Wear detected,True,394.56
+PM-00197,VEH-005,2025-06-30,Preventive,2.31,3.1,Component replacement recommended,True,214.09
+PM-00198,VEH-005,2025-07-30,Preventive,1.61,1.93,Lubrication required,False,248.39
+PM-00199,VEH-005,2025-08-29,Preventive,1.15,1.28,Wear detected,True,220.18
+PM-00200,VEH-005,2025-09-28,Preventive,2.97,3.91,Wear detected,True,391.53
+PM-00201,VEH-005,2025-10-28,Preventive,2.87,3.44,Wear detected,True,217.38
+PM-00202,VEH-005,2025-11-27,Preventive,1.82,2.17,Alignment adjustment,False,283.55
+PM-00203,VEH-005,2025-12-27,Preventive,1.27,1.57,No issue found,False,266.84
+PM-00204,VEH-005,2026-01-26,Preventive,3.48,4.3,Wear detected,True,310.89
+PM-00205,VEH-005,2026-02-25,Preventive,2.34,3.3,Wear detected,True,302.75
+PM-00206,VEH-005,2026-03-27,Preventive,2.1,1.85,No issue found,False,161.27
+PM-00207,VEH-005,2026-04-26,Preventive,2.12,3.1,Lubrication required,False,230.46
+PM-00208,VEH-005,2026-05-26,Preventive,1.32,1.41,Alignment adjustment,False,182.02
+PM-00209,VEH-005,2026-06-25,Preventive,3.32,4.55,No issue found,False,382.31
+PM-00210,VEH-006,2025-01-01,Preventive,3.88,4.31,No issue found,False,440.01
+PM-00211,VEH-006,2025-01-31,Preventive,3.65,4.34,Wear detected,True,284.9
+PM-00212,VEH-006,2025-03-02,Preventive,3.46,4.06,No issue found,False,375.14
+PM-00213,VEH-006,2025-04-01,Preventive,3.85,5.35,No issue found,False,298.53
+PM-00214,VEH-006,2025-05-01,Preventive,3.82,5.57,Lubrication required,False,438.67
+PM-00215,VEH-006,2025-05-31,Preventive,2.39,2.68,No issue found,False,179.93
+PM-00216,VEH-006,2025-06-30,Preventive,1.7,2.37,No issue found,False,193.63
+PM-00217,VEH-006,2025-07-30,Preventive,2.65,2.62,No issue found,False,279.69
+PM-00218,VEH-006,2025-08-29,Preventive,2.1,2.64,Component replacement recommended,True,189.94
+PM-00219,VEH-006,2025-09-28,Preventive,3.74,5.37,Alignment adjustment,False,426.64
+PM-00220,VEH-006,2025-10-28,Preventive,2.86,3.62,Wear detected,True,207.39
+PM-00221,VEH-006,2025-11-27,Preventive,3.87,4.76,Alignment adjustment,False,341.48
+PM-00222,VEH-006,2025-12-27,Preventive,1.04,1.23,Lubrication required,False,185.18
+PM-00223,VEH-006,2026-01-26,Preventive,2.02,2.05,Lubrication required,False,210.96
+PM-00224,VEH-006,2026-02-25,Preventive,3.91,3.76,No issue found,False,275.15
+PM-00225,VEH-006,2026-03-27,Preventive,2.63,3.09,Wear detected,True,387.32
+PM-00226,VEH-006,2026-04-26,Preventive,1.86,2.42,No issue found,False,203.89
+PM-00227,VEH-006,2026-05-26,Preventive,2.39,2.08,Wear detected,True,279.07
+PM-00228,VEH-006,2026-06-25,Preventive,3.24,3.84,Wear detected,True,301.45

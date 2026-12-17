@@ -1,0 +1,13 @@
+equipment_id,production_area,pm_work_orders,pm_planned_hours,pm_actual_hours,pm_maintenance_cost_eur,follow_up_count
+MTR-001,Powertrain,19,54.61,65.69,6181.87,5
+MTR-002,Powertrain,19,51.2,59.29,5609.77,8
+MTR-003,Powertrain,19,47.85,59.34,5639.1,5
+MTR-004,Powertrain,19,43.3,48.2,4920.82,7
+BAT-001,Powertrain,19,46.78,54.29,4976.65,4
+BAT-002,Powertrain,19,48.14,56.96,5040.08,9
+VEH-001,Vehicle,19,44.24,51.9,4927.19,2
+VEH-002,Vehicle,19,52.14,59.78,5670.66,4
+VEH-003,Vehicle,19,50.61,57.63,5088.05,8
+VEH-004,Vehicle,19,48.33,57.32,4883.53,3
+VEH-005,Vehicle,19,43.42,53.63,5145.23,10
+VEH-006,Vehicle,19,55.06,66.16,5498.97,6

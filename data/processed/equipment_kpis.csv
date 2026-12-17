@@ -1,0 +1,13 @@
+equipment_id,production_area,process,criticality,baseline_reliability,installation_date,manufacturer,replacement_cost_eur,failure_count,total_downtime_hours,total_repair_hours,total_waiting_hours,total_labour_cost_eur,total_parts_cost_eur,total_maintenance_cost_eur,estimated_production_loss_eur,planned_operating_hours,operating_hours,availability_pct,mtbf_hours,mttr_hours,downtime_pct,cost_per_failure_eur
+MTR-001,Powertrain,Motor Assembly,High,0.9,2022-01-01,Siemens,85000,14,50.6,37.59,13.01,3809.76,596.75,4406.51,70893.52,10920,10869.4,99.54,776.39,2.68,0.46,314.75
+MTR-002,Powertrain,Motor Assembly,High,0.82,2022-01-01,ABB,78000,15,65.82,47.58,18.24,5029.44,2016.18,7045.62,91288.34,10920,10854.18,99.4,723.61,3.17,0.6,469.71
+MTR-003,Powertrain,Rotor Balancing,Medium,0.96,2022-01-01,KUKA,62000,5,20.22,15.37,4.85,1747.68,252.85,2000.53,27549.62,10920,10899.78,99.81,2179.96,3.07,0.19,400.11
+MTR-004,Powertrain,Rotor Balancing,High,0.74,2022-01-01,FANUC,95000,24,99.14,62.47,36.67,5904.0,2365.23,8269.23,155339.42,10920,10820.86,99.09,450.87,2.6,0.91,344.55
+BAT-001,Powertrain,Battery Module,Critical,0.88,2022-01-01,Bosch,120000,10,38.47,30.34,8.13,3347.52,626.74,3974.26,69571.5,10920,10881.53,99.65,1088.15,3.03,0.35,397.43
+BAT-002,Powertrain,Battery Module,High,0.93,2022-01-01,Siemens,110000,6,16.07,11.31,4.76,1377.12,479.76,1856.88,24875.14,10920,10903.93,99.85,1817.32,1.88,0.15,309.48
+VEH-001,Vehicle,Body Shop,Critical,0.79,2022-01-01,KUKA,180000,22,90.03,68.83,21.2,6667.2,1336.83,8004.03,136576.42,10920,10829.97,99.18,492.27,3.13,0.82,363.82
+VEH-002,Vehicle,Body Shop,High,0.91,2022-01-01,ABB,135000,13,48.98,38.22,10.76,4621.92,1345.24,5967.16,84465.67,10920,10871.02,99.55,836.23,2.94,0.45,459.01
+VEH-003,Vehicle,Paint Shop,High,0.85,2022-01-01,Dürr,210000,17,58.56,44.77,13.79,3645.6,1114.34,4759.94,92742.09,10920,10861.44,99.46,638.91,2.63,0.54,280.0
+VEH-004,Vehicle,Paint Shop,Medium,0.97,2022-01-01,FANUC,160000,4,16.49,13.84,2.65,664.32,715.52,1379.84,28298.3,10920,10903.51,99.85,2725.88,3.46,0.15,344.96
+VEH-005,Vehicle,Final Assembly,Critical,0.76,2022-01-01,Siemens,145000,20,82.96,64.5,18.46,6237.6,1804.18,8041.78,143133.37,10920,10837.04,99.24,541.85,3.22,0.76,402.09
+VEH-006,Vehicle,Final Assembly,High,0.89,2022-01-01,Bosch,130000,17,66.41,44.35,22.06,3653.28,938.31,4591.59,104447.14,10920,10853.59,99.39,638.45,2.61,0.61,270.09

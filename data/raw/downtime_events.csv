@@ -1,0 +1,168 @@
+event_id,equipment_id,event_timestamp,production_area,process,failure_mode,shift,repair_hours,waiting_hours,downtime_hours,technician_count,labour_cost_eur,parts_cost_eur,total_maintenance_cost_eur,estimated_production_loss_eur,pm_in_previous_30_days,baseline_reliability
+DT-00053,MTR-004,2025-01-05 16:00:00,Powertrain,Rotor Balancing,Hydraulic Pressure Loss,Morning,1.78,4.04,5.82,3,256.32,11.46,267.78,8172.41,False,0.74
+DT-00063,BAT-001,2025-01-12 02:00:00,Powertrain,Battery Module,Software / PLC Fault,Night,2.23,0.07,2.3,2,214.08,29.15,243.23,4468.16,False,0.88
+DT-00079,VEH-001,2025-01-16 00:00:00,Vehicle,Body Shop,Sensor Malfunction,Morning,2.09,1.3,3.39,2,200.64,31.31,231.95,6246.88,False,0.79
+DT-00045,MTR-004,2025-01-28 23:00:00,Powertrain,Rotor Balancing,Robot Calibration,Morning,1.1,1.61,2.71,2,105.6,28.38,133.98,5201.32,False,0.74
+DT-00152,VEH-006,2025-02-02 13:00:00,Vehicle,Final Assembly,Bearing Failure,Evening,2.03,0.84,2.87,2,194.88,5.69,200.57,5921.08,True,0.89
+DT-00015,MTR-002,2025-02-05 15:00:00,Powertrain,Motor Assembly,Conveyor Jam,Night,1.52,0.66,2.18,1,72.96,46.59,119.55,3532.14,True,0.82
+DT-00133,VEH-005,2025-02-08 13:00:00,Vehicle,Final Assembly,Motor Overheating,Morning,2.8,0.16,2.96,3,403.2,64.7,467.9,3281.94,False,0.76
+DT-00016,MTR-002,2025-02-15 03:00:00,Powertrain,Motor Assembly,Bearing Failure,Morning,5.11,2.8,7.91,3,735.84,33.14,768.98,9486.29,True,0.82
+DT-00003,MTR-001,2025-02-16 07:00:00,Powertrain,Motor Assembly,Motor Overheating,Night,3.01,1.1,4.11,2,288.96,24.2,313.16,6207.84,True,0.9
+DT-00041,MTR-004,2025-02-19 21:00:00,Powertrain,Rotor Balancing,Motor Overheating,Morning,1.82,0.64,2.46,1,87.36,91.94,179.3,2329.65,True,0.74
+DT-00006,MTR-001,2025-02-21 02:00:00,Powertrain,Motor Assembly,Electrical Fault,Morning,2.6,0.47,3.07,1,124.8,22.97,147.77,4643.14,False,0.9
+DT-00046,MTR-004,2025-02-21 16:00:00,Powertrain,Rotor Balancing,Conveyor Jam,Evening,2.35,2.11,4.46,2,225.6,39.19,264.79,9467.57,True,0.74
+DT-00136,VEH-005,2025-02-21 20:00:00,Vehicle,Final Assembly,Motor Overheating,Morning,3.59,0.38,3.97,3,516.96,44.57,561.53,6259.08,False,0.76
+DT-00034,MTR-003,2025-02-24 02:00:00,Powertrain,Rotor Balancing,Electrical Fault,Evening,2.75,1.91,4.66,2,264.0,11.34,275.34,5026.42,False,0.96
+DT-00062,BAT-001,2025-02-27 02:00:00,Powertrain,Battery Module,Software / PLC Fault,Morning,2.24,2.89,5.13,1,107.52,15.16,122.68,9801.1,False,0.88
+DT-00111,VEH-003,2025-02-27 03:00:00,Vehicle,Paint Shop,Electrical Fault,Morning,1.82,0.61,2.43,3,262.08,204.18,466.26,4144.53,False,0.85
+DT-00075,VEH-001,2025-03-02 17:00:00,Vehicle,Body Shop,Bearing Failure,Evening,5.11,1.43,6.54,3,735.84,57.87,793.71,6288.77,True,0.79
+DT-00128,VEH-004,2025-03-08 23:00:00,Vehicle,Paint Shop,Electrical Fault,Evening,2.34,0.21,2.55,1,112.32,59.53,171.85,3612.8,False,0.97
+DT-00108,VEH-002,2025-03-10 20:00:00,Vehicle,Body Shop,Motor Overheating,Evening,1.97,0.76,2.73,3,283.68,122.2,405.88,5487.79,False,0.91
+DT-00014,MTR-001,2025-03-11 22:00:00,Powertrain,Motor Assembly,Sensor Malfunction,Morning,1.76,2.32,4.08,1,84.48,36.97,121.45,5511.8,False,0.9
+DT-00051,MTR-004,2025-03-12 01:00:00,Powertrain,Rotor Balancing,Electrical Fault,Morning,3.64,0.3,3.94,1,174.72,161.63,336.35,3830.62,True,0.74
+DT-00106,VEH-002,2025-03-13 21:00:00,Vehicle,Body Shop,Robot Calibration,Morning,1.56,0.24,1.8,3,224.64,38.98,263.62,2283.44,False,0.91
+DT-00023,MTR-002,2025-03-29 17:00:00,Powertrain,Motor Assembly,Software / PLC Fault,Evening,1.87,0.37,2.24,2,179.52,65.14,244.66,2324.37,True,0.82
+DT-00138,VEH-005,2025-04-01 09:00:00,Vehicle,Final Assembly,Bearing Failure,Night,6.28,0.06,6.34,1,301.44,82.43,383.87,13737.15,True,0.76
+DT-00049,MTR-004,2025-04-02 15:00:00,Powertrain,Rotor Balancing,Bearing Failure,Evening,2.92,1.03,3.95,2,280.32,101.41,381.73,7598.46,False,0.74
+DT-00050,MTR-004,2025-04-04 21:00:00,Powertrain,Rotor Balancing,Sensor Malfunction,Evening,1.5,4.43,5.93,2,144.0,97.59,241.59,9219.51,False,0.74
+DT-00109,VEH-002,2025-04-10 00:00:00,Vehicle,Body Shop,Conveyor Jam,Night,2.09,0.34,2.43,2,200.64,93.93,294.57,4851.06,False,0.91
+DT-00163,VEH-006,2025-04-16 13:00:00,Vehicle,Final Assembly,Sensor Malfunction,Morning,1.52,0.61,2.13,2,145.92,12.76,158.68,2507.0,True,0.89
+DT-00129,VEH-004,2025-04-19 14:00:00,Vehicle,Paint Shop,Motor Overheating,Night,3.23,1.28,4.51,1,155.04,294.0,449.04,6455.03,False,0.97
+DT-00005,MTR-001,2025-04-21 04:00:00,Powertrain,Motor Assembly,Electrical Fault,Morning,3.16,0.92,4.08,3,455.04,58.42,513.46,7845.85,False,0.9
+DT-00144,VEH-005,2025-04-28 02:00:00,Vehicle,Final Assembly,Conveyor Jam,Morning,1.73,0.65,2.38,1,83.04,18.42,101.46,4554.92,False,0.76
+DT-00089,VEH-001,2025-05-06 03:00:00,Vehicle,Body Shop,Conveyor Jam,Morning,3.01,0.78,3.79,1,144.48,83.51,227.99,5083.61,False,0.79
+DT-00116,VEH-003,2025-05-12 01:00:00,Vehicle,Paint Shop,Bearing Failure,Evening,4.66,1.87,6.53,1,223.68,85.65,309.33,5881.4,False,0.85
+DT-00092,VEH-001,2025-05-13 22:00:00,Vehicle,Body Shop,Electrical Fault,Night,2.96,0.93,3.89,2,284.16,18.3,302.46,4197.82,True,0.79
+DT-00042,MTR-004,2025-05-19 01:00:00,Powertrain,Rotor Balancing,Motor Overheating,Night,1.02,0.16,1.18,1,48.96,115.52,164.48,2485.24,False,0.74
+DT-00122,VEH-003,2025-05-21 10:00:00,Vehicle,Paint Shop,Motor Overheating,Morning,2.12,0.2,2.32,1,101.76,50.16,151.92,4581.06,False,0.85
+DT-00150,VEH-005,2025-05-21 14:00:00,Vehicle,Final Assembly,Conveyor Jam,Morning,1.64,1.85,3.49,3,236.16,230.14,466.3,6033.83,True,0.76
+DT-00088,VEH-001,2025-05-23 13:00:00,Vehicle,Body Shop,Electrical Fault,Evening,2.88,0.85,3.73,2,276.48,26.92,303.4,6275.01,False,0.79
+DT-00028,MTR-002,2025-05-26 19:00:00,Powertrain,Motor Assembly,Motor Overheating,Morning,2.25,0.59,2.84,1,108.0,87.49,195.49,5069.2,False,0.82
+DT-00077,VEH-001,2025-05-31 18:00:00,Vehicle,Body Shop,Robot Calibration,Morning,2.61,1.62,4.23,3,375.84,22.35,398.19,5205.19,False,0.79
+DT-00017,MTR-002,2025-05-31 23:00:00,Powertrain,Motor Assembly,Sensor Malfunction,Night,1.04,1.51,2.55,2,99.84,80.23,180.07,4002.41,True,0.82
+DT-00097,VEH-002,2025-06-04 03:00:00,Vehicle,Body Shop,Conveyor Jam,Morning,4.2,1.0,5.2,3,604.8,50.01,654.81,4883.17,True,0.91
+DT-00120,VEH-003,2025-06-07 09:00:00,Vehicle,Paint Shop,Sensor Malfunction,Evening,2.31,0.97,3.28,3,332.64,54.67,387.31,7111.94,False,0.85
+DT-00167,VEH-006,2025-06-14 06:00:00,Vehicle,Final Assembly,Conveyor Jam,Night,2.51,0.9,3.41,1,120.48,72.84,193.32,4284.24,True,0.89
+DT-00069,BAT-002,2025-06-14 21:00:00,Powertrain,Battery Module,Sensor Malfunction,Morning,0.7,0.75,1.45,2,67.2,9.92,77.12,1918.27,False,0.93
+DT-00137,VEH-005,2025-06-16 00:00:00,Vehicle,Final Assembly,Electrical Fault,Evening,2.13,0.43,2.56,1,102.24,143.66,245.9,4042.05,True,0.76
+DT-00121,VEH-003,2025-06-16 13:00:00,Vehicle,Paint Shop,Bearing Failure,Evening,2.64,0.53,3.17,1,126.72,23.08,149.8,6267.44,False,0.85
+DT-00090,VEH-001,2025-06-26 04:00:00,Vehicle,Body Shop,Bearing Failure,Morning,2.35,0.72,3.07,2,225.6,14.27,239.87,4846.35,False,0.79
+DT-00080,VEH-001,2025-07-01 03:00:00,Vehicle,Body Shop,Electrical Fault,Morning,5.53,0.95,6.48,3,796.32,18.29,814.61,7288.88,False,0.79
+DT-00074,BAT-002,2025-07-07 04:00:00,Powertrain,Battery Module,Motor Overheating,Evening,1.57,0.72,2.29,2,150.72,95.44,246.16,3234.31,False,0.93
+DT-00132,VEH-005,2025-07-08 17:00:00,Vehicle,Final Assembly,Motor Overheating,Morning,1.91,2.56,4.47,2,183.36,6.23,189.59,6907.68,False,0.76
+DT-00107,VEH-002,2025-07-16 10:00:00,Vehicle,Body Shop,Bearing Failure,Evening,5.94,0.03,5.97,3,855.36,155.33,1010.69,12948.73,False,0.91
+DT-00105,VEH-002,2025-07-17 03:00:00,Vehicle,Body Shop,Motor Overheating,Evening,2.91,1.33,4.24,2,279.36,79.75,359.11,5615.93,True,0.91
+DT-00125,VEH-003,2025-07-17 04:00:00,Vehicle,Paint Shop,Hydraulic Pressure Loss,Morning,2.01,0.28,2.29,2,192.96,33.58,226.54,2585.36,True,0.85
+DT-00134,VEH-005,2025-07-26 04:00:00,Vehicle,Final Assembly,Conveyor Jam,Night,2.25,1.52,3.77,3,324.0,20.79,344.79,7696.8,False,0.76
+DT-00142,VEH-005,2025-08-01 20:00:00,Vehicle,Final Assembly,Sensor Malfunction,Morning,1.26,1.05,2.31,3,181.44,142.54,323.98,4571.55,False,0.76
+DT-00101,VEH-002,2025-08-03 17:00:00,Vehicle,Body Shop,Conveyor Jam,Morning,2.03,0.58,2.61,1,97.44,101.17,198.61,3431.9,False,0.91
+DT-00064,BAT-001,2025-08-06 16:00:00,Powertrain,Battery Module,Robot Calibration,Morning,3.06,0.08,3.14,3,440.64,13.15,453.79,5984.33,False,0.88
+DT-00031,MTR-003,2025-08-09 11:00:00,Powertrain,Rotor Balancing,Conveyor Jam,Morning,3.88,0.89,4.77,2,372.48,75.79,448.27,5735.17,False,0.96
+DT-00127,VEH-004,2025-08-11 09:00:00,Vehicle,Paint Shop,Electrical Fault,Morning,5.36,1.09,6.45,1,257.28,113.15,370.43,13759.39,False,0.97
+DT-00081,VEH-001,2025-08-12 03:00:00,Vehicle,Body Shop,Software / PLC Fault,Evening,1.95,0.7,2.65,2,187.2,70.02,257.22,5417.91,False,0.79
+DT-00126,VEH-003,2025-08-12 06:00:00,Vehicle,Paint Shop,Robot Calibration,Morning,1.85,0.36,2.21,2,177.6,132.52,310.12,2579.09,False,0.85
+DT-00030,MTR-003,2025-08-16 15:00:00,Powertrain,Rotor Balancing,Robot Calibration,Night,3.07,0.22,3.29,2,294.72,40.77,335.49,3536.48,False,0.96
+DT-00160,VEH-006,2025-08-22 05:00:00,Vehicle,Final Assembly,Sensor Malfunction,Morning,1.43,2.18,3.61,1,68.64,24.45,93.09,4639.53,True,0.89
+DT-00082,VEH-001,2025-08-24 15:00:00,Vehicle,Body Shop,Hydraulic Pressure Loss,Morning,3.27,0.35,3.62,2,313.92,9.15,323.07,3343.46,False,0.79
+DT-00001,MTR-001,2025-08-25 10:00:00,Powertrain,Motor Assembly,Conveyor Jam,Night,2.97,1.45,4.42,2,285.12,23.12,308.24,7164.64,True,0.9
+DT-00104,VEH-002,2025-08-26 11:00:00,Vehicle,Body Shop,Conveyor Jam,Evening,2.82,0.85,3.67,2,270.72,51.46,322.18,4936.41,False,0.91
+DT-00021,MTR-002,2025-08-29 18:00:00,Powertrain,Motor Assembly,Bearing Failure,Evening,5.24,2.24,7.48,2,503.04,7.03,510.07,11655.55,False,0.82
+DT-00035,MTR-004,2025-09-01 02:00:00,Powertrain,Rotor Balancing,Electrical Fault,Night,3.61,2.55,6.16,3,519.84,11.23,531.07,6246.37,False,0.74
+DT-00099,VEH-002,2025-09-04 01:00:00,Vehicle,Body Shop,Conveyor Jam,Morning,2.45,1.15,3.6,3,352.8,214.98,567.78,6958.06,False,0.91
+DT-00070,BAT-002,2025-09-05 05:00:00,Powertrain,Battery Module,Conveyor Jam,Morning,0.63,1.45,2.08,3,90.72,125.94,216.66,2292.31,False,0.93
+DT-00114,VEH-003,2025-09-07 10:00:00,Vehicle,Paint Shop,Motor Overheating,Evening,3.12,1.67,4.79,1,149.76,99.32,249.08,8497.19,False,0.85
+DT-00161,VEH-006,2025-09-07 23:00:00,Vehicle,Final Assembly,Motor Overheating,Evening,1.92,0.53,2.45,1,92.16,26.35,118.51,2763.85,False,0.89
+DT-00123,VEH-003,2025-09-10 16:00:00,Vehicle,Paint Shop,Sensor Malfunction,Evening,1.77,1.09,2.86,2,169.92,102.81,272.73,2577.97,True,0.85
+DT-00056,MTR-004,2025-09-12 11:00:00,Powertrain,Rotor Balancing,Bearing Failure,Morning,3.68,1.12,4.8,1,176.64,172.05,348.69,7398.13,True,0.74
+DT-00085,VEH-001,2025-09-13 04:00:00,Vehicle,Body Shop,Robot Calibration,Night,2.09,0.94,3.03,1,100.32,229.93,330.25,6110.53,False,0.79
+DT-00026,MTR-002,2025-09-16 21:00:00,Powertrain,Motor Assembly,Hydraulic Pressure Loss,Morning,1.59,0.12,1.71,2,152.64,18.23,170.87,3354.23,True,0.82
+DT-00055,MTR-004,2025-09-17 18:00:00,Powertrain,Rotor Balancing,Software / PLC Fault,Morning,1.83,2.23,4.06,3,263.52,70.68,334.2,6131.11,True,0.74
+DT-00094,VEH-001,2025-09-20 18:00:00,Vehicle,Body Shop,Hydraulic Pressure Loss,Evening,2.37,1.15,3.52,1,113.76,47.11,160.87,4114.38,False,0.79
+DT-00112,VEH-003,2025-09-20 21:00:00,Vehicle,Paint Shop,Software / PLC Fault,Morning,2.23,0.66,2.89,2,214.08,36.29,250.37,3021.2,False,0.85
+DT-00018,MTR-002,2025-09-23 00:00:00,Powertrain,Motor Assembly,Bearing Failure,Night,3.67,0.89,4.56,3,528.48,48.49,576.97,7179.79,False,0.82
+DT-00078,VEH-001,2025-09-25 07:00:00,Vehicle,Body Shop,Conveyor Jam,Night,5.03,2.83,7.86,1,241.44,103.51,344.95,13212.3,True,0.79
+DT-00020,MTR-002,2025-09-25 11:00:00,Powertrain,Motor Assembly,Bearing Failure,Morning,3.79,2.32,6.11,3,545.76,22.32,568.08,11673.93,False,0.82
+DT-00098,VEH-002,2025-09-25 19:00:00,Vehicle,Body Shop,Sensor Malfunction,Evening,1.87,1.95,3.82,3,269.28,76.39,345.67,8347.41,False,0.91
+DT-00139,VEH-005,2025-10-01 00:00:00,Vehicle,Final Assembly,Hydraulic Pressure Loss,Evening,11.85,0.62,12.47,2,1137.6,32.24,1169.84,27329.33,False,0.76
+DT-00076,VEH-001,2025-10-05 14:00:00,Vehicle,Body Shop,Software / PLC Fault,Morning,2.15,1.45,3.6,3,309.6,148.67,458.27,5903.91,False,0.79
+DT-00013,MTR-001,2025-10-08 02:00:00,Powertrain,Motor Assembly,Electrical Fault,Evening,3.33,0.77,4.1,2,319.68,65.32,385.0,3911.8,False,0.9
+DT-00061,BAT-001,2025-10-10 10:00:00,Powertrain,Battery Module,Software / PLC Fault,Evening,1.75,0.23,1.98,3,252.0,23.63,275.63,3465.66,False,0.88
+DT-00047,MTR-004,2025-10-12 06:00:00,Powertrain,Rotor Balancing,Conveyor Jam,Morning,2.34,3.12,5.46,3,336.96,160.17,497.13,7951.26,False,0.74
+DT-00058,MTR-004,2025-10-13 12:00:00,Powertrain,Rotor Balancing,Sensor Malfunction,Night,1.78,1.22,3.0,2,170.88,40.16,211.04,4989.78,False,0.74
+DT-00007,MTR-001,2025-10-15 00:00:00,Powertrain,Motor Assembly,Electrical Fault,Morning,3.23,1.25,4.48,2,310.08,34.39,344.47,5281.74,False,0.9
+DT-00087,VEH-001,2025-10-17 17:00:00,Vehicle,Body Shop,Robot Calibration,Morning,1.78,0.29,2.07,2,170.88,39.02,209.9,4498.09,False,0.79
+DT-00100,VEH-002,2025-10-17 21:00:00,Vehicle,Body Shop,Electrical Fault,Evening,6.21,0.85,7.06,3,894.24,52.69,946.93,15471.14,True,0.91
+DT-00149,VEH-005,2025-10-18 04:00:00,Vehicle,Final Assembly,Sensor Malfunction,Night,2.27,1.32,3.59,3,326.88,22.92,349.8,5553.52,False,0.76
+DT-00060,BAT-001,2025-10-18 11:00:00,Powertrain,Battery Module,Bearing Failure,Evening,3.0,0.9,3.9,3,432.0,42.41,474.41,8089.87,False,0.88
+DT-00135,VEH-005,2025-10-18 14:00:00,Vehicle,Final Assembly,Motor Overheating,Night,3.3,1.42,4.72,3,475.2,187.34,662.54,6518.22,False,0.76
+DT-00102,VEH-002,2025-10-20 14:00:00,Vehicle,Body Shop,Hydraulic Pressure Loss,Morning,1.85,1.11,2.96,2,177.6,68.68,246.28,5273.31,False,0.91
+DT-00025,MTR-002,2025-10-24 22:00:00,Powertrain,Motor Assembly,Electrical Fault,Night,1.14,0.65,1.79,3,164.16,498.22,662.38,2571.05,False,0.82
+DT-00083,VEH-001,2025-10-28 09:00:00,Vehicle,Body Shop,Bearing Failure,Evening,7.14,0.79,7.93,2,685.44,79.78,765.22,14618.96,False,0.79
+DT-00146,VEH-005,2025-11-04 04:00:00,Vehicle,Final Assembly,Software / PLC Fault,Morning,3.41,0.55,3.96,1,163.68,109.36,273.04,8261.29,False,0.76
+DT-00052,MTR-004,2025-11-05 19:00:00,Powertrain,Rotor Balancing,Sensor Malfunction,Morning,1.31,1.62,2.93,2,125.76,12.24,138.0,4054.94,True,0.74
+DT-00024,MTR-002,2025-11-09 06:00:00,Powertrain,Motor Assembly,Software / PLC Fault,Evening,4.65,0.3,4.95,2,446.4,30.24,476.64,4569.78,True,0.82
+DT-00054,MTR-004,2025-11-09 20:00:00,Powertrain,Rotor Balancing,Motor Overheating,Morning,3.57,1.03,4.6,2,342.72,278.37,621.09,7464.7,False,0.74
+DT-00124,VEH-003,2025-11-16 11:00:00,Vehicle,Paint Shop,Robot Calibration,Evening,2.95,1.28,4.23,3,424.8,42.24,467.04,4134.12,True,0.85
+DT-00044,MTR-004,2025-11-19 14:00:00,Powertrain,Rotor Balancing,Electrical Fault,Night,2.01,0.53,2.54,3,289.44,80.87,370.31,4321.05,True,0.74
+DT-00091,VEH-001,2025-11-23 11:00:00,Vehicle,Body Shop,Bearing Failure,Evening,5.1,0.25,5.35,3,734.4,7.7,742.1,6570.69,True,0.79
+DT-00117,VEH-003,2025-11-27 03:00:00,Vehicle,Paint Shop,Electrical Fault,Morning,2.76,0.58,3.34,1,132.48,6.7,139.18,6580.01,False,0.85
+DT-00048,MTR-004,2025-12-03 07:00:00,Powertrain,Rotor Balancing,Hydraulic Pressure Loss,Evening,4.03,0.31,4.34,2,386.88,34.51,421.39,6266.61,False,0.74
+DT-00113,VEH-003,2025-12-08 15:00:00,Vehicle,Paint Shop,Bearing Failure,Evening,3.97,0.41,4.38,3,571.68,28.33,600.01,9632.71,False,0.85
+DT-00067,BAT-001,2025-12-10 02:00:00,Powertrain,Battery Module,Hydraulic Pressure Loss,Morning,3.04,0.57,3.61,3,437.76,92.25,530.01,6616.88,False,0.88
+DT-00166,VEH-006,2025-12-11 04:00:00,Vehicle,Final Assembly,Sensor Malfunction,Night,1.67,2.49,4.16,2,160.32,169.47,329.79,6276.2,True,0.89
+DT-00068,BAT-001,2025-12-11 23:00:00,Powertrain,Battery Module,Software / PLC Fault,Evening,2.16,0.55,2.71,1,103.68,15.32,119.0,4535.93,False,0.88
+DT-00119,VEH-003,2025-12-13 02:00:00,Vehicle,Paint Shop,Sensor Malfunction,Morning,0.61,0.44,1.05,3,87.84,37.18,125.02,1184.35,False,0.85
+DT-00072,BAT-002,2025-12-13 15:00:00,Powertrain,Battery Module,Robot Calibration,Morning,2.06,0.47,2.53,2,197.76,35.7,233.46,3963.38,False,0.93
+DT-00162,VEH-006,2025-12-15 00:00:00,Vehicle,Final Assembly,Software / PLC Fault,Morning,2.13,0.32,2.45,1,102.24,28.94,131.18,5276.99,True,0.89
+DT-00118,VEH-003,2025-12-19 18:00:00,Vehicle,Paint Shop,Robot Calibration,Morning,4.66,0.65,5.31,1,223.68,49.96,273.64,9958.09,False,0.85
+DT-00156,VEH-006,2025-12-20 21:00:00,Vehicle,Final Assembly,Conveyor Jam,Morning,2.5,3.2,5.7,1,120.0,94.46,214.46,7374.97,False,0.89
+DT-00019,MTR-002,2026-01-02 01:00:00,Powertrain,Motor Assembly,Hydraulic Pressure Loss,Morning,5.76,1.1,6.86,3,829.44,16.05,845.49,8322.98,True,0.82
+DT-00057,MTR-004,2026-01-06 18:00:00,Powertrain,Rotor Balancing,Bearing Failure,Evening,3.1,0.95,4.05,3,446.4,66.91,513.31,5575.19,False,0.74
+DT-00096,VEH-001,2026-01-09 05:00:00,Vehicle,Body Shop,Electrical Fault,Morning,5.05,2.28,7.33,1,242.4,39.73,282.13,15554.44,False,0.79
+DT-00033,MTR-003,2026-01-12 15:00:00,Powertrain,Rotor Balancing,Conveyor Jam,Evening,4.38,1.11,5.49,3,630.72,27.18,657.9,10185.93,True,0.96
+DT-00004,MTR-001,2026-01-16 19:00:00,Powertrain,Motor Assembly,Motor Overheating,Evening,1.71,0.31,2.02,1,82.08,16.93,99.01,2638.27,False,0.9
+DT-00115,VEH-003,2026-01-18 17:00:00,Vehicle,Paint Shop,Electrical Fault,Morning,1.63,0.33,1.96,1,78.24,41.61,119.85,3015.72,False,0.85
+DT-00151,VEH-006,2026-01-27 11:00:00,Vehicle,Final Assembly,Hydraulic Pressure Loss,Evening,5.4,0.35,5.75,2,518.4,146.72,665.12,8955.57,False,0.89
+DT-00011,MTR-001,2026-01-27 18:00:00,Powertrain,Motor Assembly,Software / PLC Fault,Night,2.39,0.28,2.67,1,114.72,114.15,228.87,3962.73,True,0.9
+DT-00155,VEH-006,2026-01-28 04:00:00,Vehicle,Final Assembly,Conveyor Jam,Evening,2.31,0.2,2.51,1,110.88,30.99,141.87,3044.58,False,0.89
+DT-00043,MTR-004,2026-01-30 17:00:00,Powertrain,Rotor Balancing,Electrical Fault,Evening,5.45,0.71,6.16,2,523.2,59.87,583.07,12359.86,True,0.74
+DT-00140,VEH-005,2026-01-30 22:00:00,Vehicle,Final Assembly,Motor Overheating,Morning,1.8,1.6,3.4,1,86.4,15.0,101.4,3579.37,True,0.76
+DT-00009,MTR-001,2026-02-06 17:00:00,Powertrain,Motor Assembly,Sensor Malfunction,Morning,1.84,0.38,2.22,3,264.96,88.85,353.81,2463.43,False,0.9
+DT-00110,VEH-003,2026-02-11 08:00:00,Vehicle,Paint Shop,Bearing Failure,Morning,3.66,1.86,5.52,1,175.68,86.06,261.74,10989.91,True,0.85
+DT-00157,VEH-006,2026-02-13 19:00:00,Vehicle,Final Assembly,Electrical Fault,Night,2.17,2.1,4.27,1,104.16,15.36,119.52,7248.63,False,0.89
+DT-00148,VEH-005,2026-02-17 04:00:00,Vehicle,Final Assembly,Sensor Malfunction,Evening,2.32,0.78,3.1,2,222.72,221.67,444.39,5422.36,False,0.76
+DT-00147,VEH-005,2026-02-18 22:00:00,Vehicle,Final Assembly,Hydraulic Pressure Loss,Night,4.41,0.5,4.91,2,423.36,214.41,637.77,4997.17,True,0.76
+DT-00010,MTR-001,2026-02-20 15:00:00,Powertrain,Motor Assembly,Bearing Failure,Morning,5.5,1.33,6.83,3,792.0,10.1,802.1,6925.24,True,0.9
+DT-00165,VEH-006,2026-02-25 03:00:00,Vehicle,Final Assembly,Bearing Failure,Night,2.89,0.48,3.37,2,277.44,45.89,323.33,6057.65,False,0.89
+DT-00158,VEH-006,2026-03-03 18:00:00,Vehicle,Final Assembly,Electrical Fault,Evening,4.87,1.95,6.82,3,701.28,101.22,802.5,9749.67,False,0.89
+DT-00084,VEH-001,2026-03-03 19:00:00,Vehicle,Body Shop,Electrical Fault,Morning,1.71,0.56,2.27,1,82.08,70.31,152.39,3246.89,True,0.79
+DT-00145,VEH-005,2026-03-03 23:00:00,Vehicle,Final Assembly,Software / PLC Fault,Morning,3.89,0.44,4.33,1,186.72,99.75,286.47,6800.19,False,0.76
+DT-00036,MTR-004,2026-03-04 18:00:00,Powertrain,Rotor Balancing,Sensor Malfunction,Night,1.16,1.49,2.65,3,167.04,71.55,238.59,3639.64,True,0.74
+DT-00012,MTR-001,2026-03-06 13:00:00,Powertrain,Motor Assembly,Motor Overheating,Morning,2.15,1.51,3.66,3,309.6,30.14,339.74,7369.77,False,0.9
+DT-00038,MTR-004,2026-03-11 02:00:00,Powertrain,Rotor Balancing,Conveyor Jam,Night,2.01,2.13,4.14,2,192.96,559.84,752.8,7154.73,True,0.74
+DT-00153,VEH-006,2026-03-14 20:00:00,Vehicle,Final Assembly,Software / PLC Fault,Evening,1.68,2.7,4.38,1,80.64,61.23,141.87,8272.55,False,0.89
+DT-00027,MTR-002,2026-03-17 13:00:00,Powertrain,Motor Assembly,Hydraulic Pressure Loss,Morning,4.08,2.73,6.81,1,195.84,118.79,314.63,7594.45,True,0.82
+DT-00154,VEH-006,2026-03-25 03:00:00,Vehicle,Final Assembly,Sensor Malfunction,Morning,0.81,1.01,1.82,1,38.88,53.37,92.25,2939.87,False,0.89
+DT-00103,VEH-002,2026-03-27 09:00:00,Vehicle,Body Shop,Conveyor Jam,Morning,2.32,0.57,2.89,1,111.36,239.67,351.03,3977.32,False,0.91
+DT-00086,VEH-001,2026-04-05 17:00:00,Vehicle,Body Shop,Bearing Failure,Evening,1.74,0.78,2.52,2,167.04,81.12,248.16,4135.1,True,0.79
+DT-00059,BAT-001,2026-04-08 10:00:00,Powertrain,Battery Module,Bearing Failure,Night,6.75,1.4,8.15,3,972.0,65.89,1037.89,13675.87,True,0.88
+DT-00130,VEH-004,2026-04-11 10:00:00,Vehicle,Paint Shop,Hydraulic Pressure Loss,Morning,2.91,0.07,2.98,1,139.68,248.84,388.52,4471.08,False,0.97
+DT-00164,VEH-006,2026-04-13 03:00:00,Vehicle,Final Assembly,Software / PLC Fault,Night,2.34,1.94,4.28,2,224.64,27.03,251.67,6051.09,False,0.89
+DT-00002,MTR-001,2026-04-14 21:00:00,Powertrain,Motor Assembly,Robot Calibration,Night,2.44,0.64,3.08,2,234.24,35.58,269.82,3551.33,False,0.9
+DT-00095,VEH-001,2026-04-17 04:00:00,Vehicle,Body Shop,Motor Overheating,Night,2.26,0.17,2.43,2,216.96,81.21,298.17,3608.11,True,0.79
+DT-00143,VEH-005,2026-04-17 13:00:00,Vehicle,Final Assembly,Robot Calibration,Evening,1.21,0.74,1.95,2,116.16,73.06,189.22,4218.52,False,0.76
+DT-00073,BAT-002,2026-04-26 01:00:00,Powertrain,Battery Module,Motor Overheating,Morning,0.91,0.31,1.22,2,87.36,21.86,109.22,1916.52,False,0.93
+DT-00159,VEH-006,2026-05-09 03:00:00,Vehicle,Final Assembly,Robot Calibration,Night,6.17,0.26,6.43,2,592.32,21.54,613.86,13083.67,False,0.89
+DT-00093,VEH-001,2026-05-15 03:00:00,Vehicle,Body Shop,Conveyor Jam,Evening,0.65,0.08,0.73,2,62.4,56.75,119.15,809.14,False,0.79
+DT-00066,BAT-001,2026-05-16 20:00:00,Powertrain,Battery Module,Motor Overheating,Morning,1.97,0.5,2.47,2,189.12,273.4,462.52,4963.09,False,0.88
+DT-00032,MTR-003,2026-05-20 22:00:00,Powertrain,Rotor Balancing,Sensor Malfunction,Morning,1.29,0.72,2.01,3,185.76,97.77,283.53,3065.62,False,0.96
+DT-00039,MTR-004,2026-05-24 07:00:00,Powertrain,Rotor Balancing,Hydraulic Pressure Loss,Night,2.85,0.84,3.69,2,273.6,11.01,284.61,5442.78,True,0.74
+DT-00022,MTR-002,2026-05-28 12:00:00,Powertrain,Motor Assembly,Bearing Failure,Morning,3.87,1.6,5.47,2,371.52,33.64,405.16,7063.05,False,0.82
+DT-00040,MTR-004,2026-06-01 02:00:00,Powertrain,Rotor Balancing,Software / PLC Fault,Night,2.26,0.8,3.06,1,108.48,62.69,171.17,3113.77,False,0.74
+DT-00029,MTR-002,2026-06-05 22:00:00,Powertrain,Motor Assembly,Conveyor Jam,Morning,2.0,0.36,2.36,1,96.0,910.58,1006.58,2889.12,False,0.82
+DT-00071,BAT-002,2026-06-10 11:00:00,Powertrain,Battery Module,Bearing Failure,Evening,5.44,1.06,6.5,3,783.36,190.9,974.26,11550.35,False,0.93
+DT-00141,VEH-005,2026-06-13 09:00:00,Vehicle,Final Assembly,Robot Calibration,Evening,3.08,0.52,3.6,3,443.52,37.42,480.94,3535.39,False,0.76
+DT-00131,VEH-005,2026-06-14 22:00:00,Vehicle,Final Assembly,Robot Calibration,Morning,3.37,1.31,4.68,2,323.52,37.53,361.05,9833.01,False,0.76
+DT-00008,MTR-001,2026-06-17 15:00:00,Powertrain,Motor Assembly,Robot Calibration,Morning,1.5,0.28,1.78,2,144.0,35.61,179.61,3415.94,False,0.9
+DT-00037,MTR-004,2026-06-29 17:00:00,Powertrain,Rotor Balancing,Bearing Failure,Morning,5.35,1.7,7.05,1,256.8,25.96,282.76,14924.72,False,0.74
+DT-00065,BAT-001,2026-06-30 20:00:00,Powertrain,Battery Module,Electrical Fault,Evening,4.14,0.94,5.08,1,198.72,56.38,255.1,7970.61,False,0.88

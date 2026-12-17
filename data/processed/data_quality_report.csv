@@ -1,0 +1,13 @@
+check,passed,details
+Asset master is not empty,True,12 records
+Downtime dataset is not empty,True,167 records
+PM dataset is not empty,True,228 records
+Production dataset is not empty,True,1092 records
+Unique equipment IDs,True,12 unique IDs
+Unique downtime event IDs,True,167 unique IDs
+Unique PM work order IDs,True,228 unique IDs
+No missing critical downtime fields,True,0 missing values
+Downtime equipment references are valid,True,0 unknown equipment IDs
+PM equipment references are valid,True,0 unknown equipment IDs
+Downtime durations are non-negative,True,0 invalid records
+Downtime events are within the study period,True,0 out-of-range events
